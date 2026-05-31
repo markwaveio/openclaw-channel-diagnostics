@@ -1,0 +1,4 @@
+openclaw-diagnostics-*.md
+sample-openclaw-diagnostics.md
+__pycache__/
+.DS_Store
